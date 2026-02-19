@@ -1,10 +1,23 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Base Mini App Meta -->
+<meta property="og:title" content="Snake on Base" />
+<meta property="og:description" content="Mint your access pass and play Snake on Base." />
+<meta property="og:image" content="https://https://snake-game-nine-alpha-54.vercel.app//favicon.png" />
+<meta name="fc:miniapp" content="true" />
+
+<!-- Mini App SDK -->
+<script src="https://unpkg.com/@farcaster/miniapp-sdk/dist/index.umd.js"></script>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Snake on Base</title>
 <link rel="icon" type="image/png" href="favicon.png">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="manifest" href="/manifest.json">
 <style>
 body{
   margin:0;
